@@ -1,28 +1,54 @@
 <h1 align="center">Hi 👋, I'm Yevhenii Korniev</h1>
-<h3 align="center">A passionate python developer / machine learning engineer currently living in Barcelona!</h3>
+<h3 align="center">Python Backend Engineer · FastAPI · Django · GenAI — based in Barcelona 🇪🇸</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=korniev&label=Profile%20views&color=0e75b6&style=flat" alt="korniev" /> </p>
-
-- 🔭 I’m currently working on [Tandemetry](https://github.com/tandemetry/tandemetry) and [Booking Saas](https://github.com/Korniev/Booking-SaaS)
-
-- 🌱 I’m currently learning **Machine Learning, AI and pursuing AWS certificates**
-
-- 👯 I’m looking to collaborate on **python django/fastapi / data science / machine learning projects**
-
-- 🤝 I’m looking for help with **ds, ml or python web projects**
-
-- 👨‍💻 All of my projects are available at [https://github.com/Korniev](https://github.com/Korniev)
-
-- 📫 How to reach me **korniev92@gmail.com** or **https://www.linkedin.com/in/korniev/**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/korniev/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/korniev/" height="30" width="40" /></a>
-<a href="https://www.kaggle.com/work" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="yevhenii korniev" height="30" width="40" /></a>
-<a href="https://www.facebook.com/YevheniiKorniev/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="https://www.facebook.com/profile.php?id=100009173544858" height="30" width="40" /></a>
-<a href="https://instagram.com/kornev_yevgeniy" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="kornev_yevgeniy" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/korniev/"><img src="https://img.shields.io/badge/LinkedIn-korniev-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:korniev92@gmail.com"><img src="https://img.shields.io/badge/Email-korniev92%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=korniev&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://mariadb.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://www.rabbitmq.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/rabbitmq/rabbitmq-icon.svg" alt="rabbitMQ" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+Backend engineer with 3 years of commercial experience building **FastAPI and Django** backends for fintech,
+industrial AI and multi-tenant SaaS. I ship **production LLM features** (Azure OpenAI, Gemini, Claude, LangGraph, RAG)
+and own delivery end to end — from schema design to CI/CD and cloud deployment on Azure, GCP and AWS.
+I work daily with an **agent-driven development workflow** (Claude Code: planner, developer and reviewer agents with human approval gates).
 
+### 🔭 What I'm building
+
+- **[Tandemetry](https://github.com/tandemetry/tandemetry)** — open-source, self-hosted analytics for AI coding agents:
+  how agents vs humans ship code (merge rate, reverts, rework, CI failures, cost per PR).
+  *FastAPI · Kafka · ClickHouse · PostgreSQL · Kubernetes · OpenTelemetry*
+- **[Booking SaaS](https://github.com/Korniev/Booking-SaaS)** — booking backend with JWT + refresh tokens, RBAC,
+  transactional booking logic with concurrency protection, caching and background notifications.
+  *FastAPI · PostgreSQL · Redis · Celery · Docker*
+
+### 💼 Highlights
+
+- Built a **LangGraph multi-agent system** (6 specialised agents: parallel experts, supervisor, QA, conditional RAG) with schema-validated outputs
+- Introduced an **agent-driven SDLC** on a fintech platform, with per-ticket token-usage metrics
+- Prepared a platform for **SOC 2**: vulnerability scanning, pentest remediation, 2FA, refresh tokens, rate limiting
+- Designed **multi-tenant** backends: database-per-client routed by subdomain, and schema-per-tenant with django-tenants
+- **AWS Certified AI Practitioner**
+
+### 🛠️ Tech stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,fastapi,django,postgres,redis,mongodb,docker,kubernetes,kafka&perline=9" alt="Python, FastAPI, Django, PostgreSQL, Redis, MongoDB, Docker, Kubernetes, Kafka" /><br/>
+  <img src="https://skillicons.dev/icons?i=aws,gcp,azure,terraform,githubactions,git,linux,pytorch,sklearn&perline=9" alt="AWS, GCP, Azure, Terraform, GitHub Actions, Git, Linux, PyTorch, scikit-learn" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
+  <img src="https://img.shields.io/badge/Celery-37814A?style=flat&logo=celery&logoColor=white" alt="Celery" />
+  <img src="https://img.shields.io/badge/ClickHouse-FFCC01?style=flat&logo=clickhouse&logoColor=black" alt="ClickHouse" />
+  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat" alt="Qdrant" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langgraph&logoColor=white" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=flat&logo=claude&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/Azure%20OpenAI-0078D4?style=flat" alt="Azure OpenAI" />
+  <img src="https://img.shields.io/badge/Gemini%20%2F%20Vertex%20AI-8E75B2?style=flat&logo=googlegemini&logoColor=white" alt="Gemini / Vertex AI" />
+  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat&logo=pytest&logoColor=white" alt="pytest" />
+</p>
+
+### 🌍 Languages
+
+Ukrainian & Russian (native) · Spanish (fluent) · English (B2)
