@@ -17,9 +17,9 @@ I work daily with an **agent-driven development workflow** (Claude Code: planner
 - **[Tandemetry](https://github.com/tandemetry/tandemetry)** — open-source, self-hosted analytics for AI coding agents:
   how agents vs humans ship code (merge rate, reverts, rework, CI failures, cost per PR).
   *FastAPI · Kafka · ClickHouse · PostgreSQL · Kubernetes · OpenTelemetry*
-- **[Booking SaaS](https://github.com/Korniev/Booking-SaaS)** — booking backend with JWT + refresh tokens, RBAC,
-  transactional booking logic with concurrency protection, caching and background notifications.
-  *FastAPI · PostgreSQL · Redis · Celery · Docker*
+- **[Booking SaaS](https://github.com/Korniev/Booking-SaaS)** — multi-tenant booking backend: JWT auth,
+  overlap-proof bookings enforced by a PostgreSQL exclusion constraint, idempotency keys and Redis caching.
+  *FastAPI · PostgreSQL · Redis · Docker*
 
 ### 💼 Highlights
 
